@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sprout Hollow — a gardening game</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>🌱 Sprout Hollow</h1>
+  <p>Till, plant, water and harvest your way to the Harvest Festival.</p>
+  <button id="new-game" type="button">Start a new garden</button>
+</header>
+<main>
+  <canvas id="garden" width="1280" height="720" aria-label="Sprout Hollow gardening game: 18 garden plots, a tool belt, seed shop, harvest basket and market orders"></canvas>
+  <p id="status" role="status" aria-live="polite"></p>
+</main>
+<footer>
+  <p>Keys: <b>1–5</b> tools · <b>6 7 8 9 0 -</b> seeds · <b>Space</b> end day · <b>S</b> sell all · <b>F</b> refill can · <b>B</b> buy fertilizer · <b>H</b> help · <b>R</b> restart after the festival. Mouse works for everything too. Your garden is saved in this browser.</p>
+  <p>Goal: earn <b>200 coins</b> by day 28 to become Harvest Festival Champion.</p>
+</footer>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
